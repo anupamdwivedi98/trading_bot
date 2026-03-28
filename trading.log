@@ -1,0 +1,2 @@
+2026-03-28 23:30:45,535 - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-03-28 23:30:46,588 - ERROR - Error: APIError(code=-2014): API-key format invalid.
